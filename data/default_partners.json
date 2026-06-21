@@ -1,0 +1,26 @@
+[
+    {
+        "id": "geo-hydro",
+        "name": "GeoHydro Consulting",
+        "specialty": "Forages · Géophysique électrique",
+        "badge": "Certifiée",
+        "logo_text": "GH",
+        "logo_color": "#1D9E75"
+    },
+    {
+        "id": "sondearth",
+        "name": "SondEarth SARL",
+        "specialty": "Sismique réfraction · Études géologiques",
+        "badge": "Partenaire",
+        "logo_text": "SE",
+        "logo_color": "#378ADD"
+    },
+    {
+        "id": "agropepinieres",
+        "name": "AgroPépinières du Centre",
+        "specialty": "Fournisseur plantes · Plants certifiés",
+        "badge": "Fournisseur",
+        "logo_text": "AP",
+        "logo_color": "#EF9F27"
+    }
+]

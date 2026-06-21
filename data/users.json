@@ -1,0 +1,162 @@
+{
+  "75.hachemnajjar@gmail.com": {
+    "id": "6ccd35d5-67f9-460a-8a26-32450f3b7ef3",
+    "email": "75.hachemnajjar@gmail.com",
+    "name": "Admin",
+    "password_hash": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+    "role": "admin",
+    "approved": true,
+    "token": "GdmSoyFVMx9-Pj1P_PNvbkZCzslgbNHMTUAebCO9BUQ",
+    "created_at": "2026-06-20T20:51:00.987238+00:00"
+  },
+  "user@demo.com": {
+    "id": "4d286fa5-98a4-4d3a-ae2a-f80c469b7a38",
+    "email": "user@demo.com",
+    "name": "User",
+    "password_hash": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+    "role": "user",
+    "approved": true,
+    "token": "PibMYTUQDTA5uJdEQkpsd1rHiJ8QOBWaeWeMD1-CU6o",
+    "created_at": "2026-06-20T20:51:31.751913+00:00"
+  },
+  "test@demo.com": {
+    "id": "00665737-7599-4b6c-89df-c9e90abf30dd",
+    "email": "test@demo.com",
+    "name": "Test",
+    "password_hash": "d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4dad7a3a725000feb82e8f1",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-20T21:02:48.681263+00:00"
+  },
+  "test@test.com": {
+    "id": "d895f897-d648-47c5-8933-dc7f11043197",
+    "email": "test@test.com",
+    "name": "Test",
+    "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-20T22:02:20.368169+00:00"
+  },
+  "qa_e2e_test@test.com": {
+    "id": "5581b18c-2e89-4249-93a2-2496c361b5a2",
+    "email": "qa_e2e_test@test.com",
+    "name": "QA",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": true,
+    "token": null,
+    "created_at": "2026-06-21T09:50:56.738375+00:00"
+  },
+  "xss_test@test.com": {
+    "id": "371e1391-e1ef-481a-9abe-ecdbbbf38046",
+    "email": "xss_test@test.com",
+    "name": "<script>alert(1)</script>",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T09:51:31.302169+00:00"
+  },
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@test.com": {
+    "id": "563fc4f9-e98f-4897-93fe-3a42346a3365",
+    "email": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@test.com",
+    "name": "Test",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T09:51:33.340450+00:00"
+  },
+  "flowtest@test.com": {
+    "id": "70b8b2f9-bd09-4757-851a-97f2620037db",
+    "email": "flowtest@test.com",
+    "name": "FlowTest",
+    "password_hash": "6e9f78c1c24acdee688a360f1212c9b9989e7469d6a6e39e4ed7ca279f0c7846",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T09:51:56.229872+00:00"
+  },
+  "testui@example.com": {
+    "id": "b5f3a751-cb3f-4e14-aa6a-4a1c08f2c6e2",
+    "email": "testui@example.com",
+    "name": "Test UI User",
+    "password_hash": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
+    "role": "user",
+    "approved": true,
+    "token": "PLZDvPidzQsHbstsInhBGuba_gBRgZFMU8tv980-0PE",
+    "created_at": "2026-06-21T10:00:37.203615+00:00"
+  },
+  "qa_5dbea6da@test.com": {
+    "id": "9ec4535f-6f8a-40a3-9c59-39a0bcd65f44",
+    "email": "qa_5dbea6da@test.com",
+    "name": "QA",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T10:14:23.158550+00:00"
+  },
+  "xss_5dbea6da@test.com": {
+    "id": "9d0f92e9-804f-4947-9a14-61a9033eae68",
+    "email": "xss_5dbea6da@test.com",
+    "name": "<script>alert(1)</script>",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T10:14:57.725069+00:00"
+  },
+  "qa_289495f3@test.com": {
+    "id": "a1b4b9f4-1b44-443b-ba33-ce63fb21c907",
+    "email": "qa_289495f3@test.com",
+    "name": "QA",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T10:30:41.003038+00:00"
+  },
+  "testlogin@test.com": {
+    "id": "1fa7d72a-d87b-422f-ba39-311badd10a51",
+    "email": "testlogin@test.com",
+    "name": "Test",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T10:31:18.230349+00:00"
+  },
+  "qa_test2@test.com": {
+    "id": "0ea8bb4b-1b6d-44e9-bfa3-425e66069e9f",
+    "email": "qa_test2@test.com",
+    "name": "QA",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T10:31:57.921879+00:00"
+  },
+  "qa_81655f25@test.com": {
+    "id": "a7a3a2d1-1fd2-4354-9dd6-cfd155553fb9",
+    "email": "qa_81655f25@test.com",
+    "name": "QA",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T10:32:56.776816+00:00"
+  },
+  "xss_81655f25@test.com": {
+    "id": "5b12265a-b017-4c4e-9a78-df056d1ba23d",
+    "email": "xss_81655f25@test.com",
+    "name": "<script>alert(1)</script>",
+    "password_hash": "85777f270ad7cf2a790981bbae3c4e484a1dc55e24a77390d692fbf1cffa12fa",
+    "role": "user",
+    "approved": false,
+    "token": null,
+    "created_at": "2026-06-21T10:33:34.378230+00:00"
+  }
+}
